@@ -238,6 +238,19 @@ document.addEventListener("DOMContentLoaded", function () {
   document.querySelectorAll(".section").forEach((section) => {
     observer.observe(section);
   });
+  const skillsLink = document.querySelector(".skill-link a"); // رابط skills في الهيدر
+
+  skillsLink.addEventListener("click", function (e) {
+    e.preventDefault();
+
+    if (window.innerWidth <= 768) {
+      document
+        .getElementById("skills-mobile")
+        .scrollIntoView({ behavior: "smooth" });
+    } else {
+      document.getElementById("skills").scrollIntoView({ behavior: "smooth" });
+    }
+  });
 });
 
 function increaseTape() {
