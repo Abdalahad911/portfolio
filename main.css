@@ -247,6 +247,11 @@ p {
   /* overflow: hidden; */
   transition: 0.3s;
 }
+@media (max-width: 767px) {
+  .head {
+    font-size: 30px;
+  }
+}
 .head::before {
   content: "";
   width: 50px;
